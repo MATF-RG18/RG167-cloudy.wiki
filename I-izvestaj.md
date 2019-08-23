@@ -2,4 +2,4 @@
 Postavljen pocetni prozor i pozadina.
 
 ## Plan za sledeci izvestaj:
-Iscrtavanje oblaka i njihovo kretanje u desno.
+Iscrtavanje oblaka, topa i postolja.
