@@ -5,6 +5,8 @@
 ## Plan za sledeci izvestaj:
 * Omoguciti pucanje, napraviti metke.
 * Dodati detekciju sudara pucnja sa oblacima.
+* Dodati tekst koji ce predstavljati trenutni rezultat.
+* Obraditi slucaj kad je igrac izgubio.
 
 Trenutni izgled programa:
 ![](https://github.com/MATF-RG18/RG167-cloudy/blob/master/Screenshots/Screenshot%20from%202019-08-23%2022-32-45.png)
